@@ -1462,7 +1462,7 @@
         "selectedNameExample": "",
         "notes": "Run basic auto color correction.",
         "version": 30,
-        "group": "colurCorrection"
+        "group": "colorCorrection"
     },
     {
         "name": "ColorCorrectionReset",
