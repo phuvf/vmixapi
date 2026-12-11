@@ -1462,7 +1462,7 @@
         "selectedNameExample": "",
         "notes": "Run basic auto color correction.",
         "version": 30,
-        "group": "colorCorrection"
+        "group": "colourCorrection"
     },
     {
         "name": "ColorCorrectionReset",
@@ -1481,7 +1481,7 @@
         "selectedNameExample": "",
         "notes": "Reset color correction to default values.",
         "version": 30,
-        "group": "colorCorrection"
+        "group": "colourCorrection"
     },
     {
         "name": "CreateVirtualInput",
