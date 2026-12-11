@@ -8316,7 +8316,7 @@
         "group": "audio"
     },
     {
-        "name": "SetBusMasterGain",
+        "name": "SetMasterGain",
         "hasValue": 1,
         "hasInput": 0,
         "hasDuration": 0,
